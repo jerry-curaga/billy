@@ -1,0 +1,72 @@
+{
+  "twitter": {
+    "national": [
+      {"handle": "ShamsCharania", "name": "Shams Charania", "beat": "insider"},
+      {"handle": "wojespn", "name": "Adrian Wojnarowski", "beat": "insider"},
+      {"handle": "WindhorstESPN", "name": "Brian Windhorst", "beat": "insider"},
+      {"handle": "TheSteinLine", "name": "Marc Stein", "beat": "insider"},
+      {"handle": "ChrisBHaynes", "name": "Chris Haynes", "beat": "insider"},
+      {"handle": "JakeLFischer", "name": "Jake Fischer", "beat": "insider"},
+      {"handle": "KevinOConnorNBA", "name": "Kevin O'Connor", "beat": "analyst"},
+      {"handle": "BobbyMarks42", "name": "Bobby Marks", "beat": "cap_expert"},
+      {"handle": "TimBontemps", "name": "Tim Bontemps", "beat": "insider"},
+      {"handle": "sam_amick", "name": "Sam Amick", "beat": "insider"},
+      {"handle": "ramonashelburne", "name": "Ramona Shelburne", "beat": "insider"},
+      {"handle": "MarcJSpears", "name": "Marc J. Spears", "beat": "insider"},
+      {"handle": "ZachLowe_NBA", "name": "Zach Lowe", "beat": "analyst"},
+      {"handle": "SIChrisMannix", "name": "Chris Mannix", "beat": "analyst"},
+      {"handle": "MikeAScotto", "name": "Michael Scotto", "beat": "insider"},
+      {"handle": "HowardBeck", "name": "Howard Beck", "beat": "analyst"},
+      {"handle": "YossiGozlan", "name": "Yossi Gozlan", "beat": "cap_expert"}
+    ],
+    "beat": [
+      {"handle": "FredKatz", "name": "Fred Katz", "teams": ["NYK"], "outlet": "The Athletic"},
+      {"handle": "IanBegley", "name": "Ian Begley", "teams": ["NYK"], "outlet": "SNY"},
+      {"handle": "PompeyOnSixers", "name": "Keith Pompey", "teams": ["PHI"], "outlet": "Philly Inquirer"},
+      {"handle": "KyleNeubeck", "name": "Kyle Neubeck", "teams": ["PHI"], "outlet": "PhillyVoice"},
+      {"handle": "LakersReporter", "name": "Mike Trudell", "teams": ["LAL"], "outlet": "Spectrum"},
+      {"handle": "JaredWeissNBA", "name": "Jared Weiss", "teams": ["BOS"], "outlet": "The Athletic"},
+      {"handle": "anthonyVslater", "name": "Anthony Slater", "teams": ["GSW"], "outlet": "ESPN"},
+      {"handle": "kendra__andrews", "name": "Kendra Andrews", "teams": ["GSW"], "outlet": "ESPN"},
+      {"handle": "IraHeatBeat", "name": "Ira Winderman", "teams": ["MIA"], "outlet": "Sun Sentinel"},
+      {"handle": "Anthony_Chiang", "name": "Anthony Chiang", "teams": ["MIA"], "outlet": "Miami Herald"},
+      {"handle": "KCJHoop", "name": "KC Johnson", "teams": ["CHI"], "outlet": "NBC Sports Chicago"},
+      {"handle": "townbrad", "name": "Brad Townsend", "teams": ["DAL"], "outlet": "Dallas Morning News"},
+      {"handle": "eric_nehm", "name": "Eric Nehm", "teams": ["MIL"], "outlet": "The Athletic"},
+      {"handle": "msinger", "name": "Mike Singer", "teams": ["DEN"], "outlet": "Denver Post"},
+      {"handle": "ChrisFedor", "name": "Chris Fedor", "teams": ["CLE"], "outlet": "Cleveland.com"},
+      {"handle": "JLew1050", "name": "Josh Lewenberg", "teams": ["TOR"], "outlet": "TSN"},
+      {"handle": "JonKrawczynski", "name": "Jon Krawczynski", "teams": ["MIN"], "outlet": "The Athletic"},
+      {"handle": "DuaneRankin", "name": "Duane Rankin", "teams": ["PHX"], "outlet": "Arizona Republic"},
+      {"handle": "GeraldBourguet", "name": "Gerald Bourguet", "teams": ["PHX"], "outlet": "ArizonaSports.com"},
+      {"handle": "JMcDonald_SAEN", "name": "Jeff McDonald", "teams": ["SAS"], "outlet": "SA Express-News"},
+      {"handle": "DrewHill_DM", "name": "Drew Hill", "teams": ["MEM"], "outlet": "Daily Memphian"},
+      {"handle": "James_HamNBA", "name": "James Ham", "teams": ["SAC"], "outlet": "NBC Sports California"},
+      {"handle": "WillGuillory", "name": "Will Guillory", "teams": ["NOP"], "outlet": "The Athletic"},
+      {"handle": "Jonathan_Feigen", "name": "Jonathan Feigen", "teams": ["HOU"], "outlet": "Houston Chronicle"},
+      {"handle": "ScottAgness", "name": "Scott Agness", "teams": ["IND"], "outlet": "Fieldhouse Files"},
+      {"handle": "JoshuaBRobbins", "name": "Josh Robbins", "teams": ["WAS"], "outlet": "The Athletic"},
+      {"handle": "rodboone", "name": "Rod Boone", "teams": ["CHA"], "outlet": "Charlotte Observer"},
+      {"handle": "jwquick", "name": "Jason Quick", "teams": ["POR"], "outlet": "The Athletic"},
+      {"handle": "andyblarsen", "name": "Andy Larsen", "teams": ["UTA"], "outlet": "Salt Lake Tribune"},
+      {"handle": "JLEdwardsIII", "name": "James Edwards III", "teams": ["DET"], "outlet": "The Athletic"},
+      {"handle": "KLChouinard", "name": "Kevin Chouinard", "teams": ["ATL"], "outlet": "Hawks.com"},
+      {"handle": "NYPost_Lewis", "name": "Brian Lewis", "teams": ["BKN"], "outlet": "New York Post"},
+      {"handle": "therealBeede", "name": "Jason Beede", "teams": ["ORL"], "outlet": "Orlando Sentinel"},
+      {"handle": "BrandonRahbar", "name": "Brandon Rahbar", "teams": ["OKC"], "outlet": "Independent"}
+    ]
+  },
+  "rss": [
+    {"name": "ESPN NBA", "url": "https://www.espn.com/espn/rss/nba/news", "tier": "national"},
+    {"name": "CBS Sports NBA", "url": "https://www.cbssports.com/rss/headlines/nba", "tier": "national"},
+    {"name": "Yahoo Sports NBA", "url": "https://sports.yahoo.com/nba/rss/", "tier": "national"},
+    {"name": "Bleacher Report NBA", "url": "https://bleacherreport.com/articles/feed?tag_id=19", "tier": "national"},
+    {"name": "The Ringer NBA", "url": "https://www.theringer.com/rss/nba/index.xml", "tier": "national"},
+    {"name": "HoopsHype", "url": "https://hoopshype.com/feed/", "tier": "national"}
+  ],
+  "reddit": [
+    {"subreddit": "nba", "sort": "hot", "tier": "community", "min_score": 50, "limit": 25},
+    {"subreddit": "nba", "sort": "new", "tier": "community", "min_score": 100, "limit": 15},
+    {"subreddit": "nbadiscussion", "sort": "hot", "tier": "community", "min_score": 25, "limit": 15}
+  ]
+}
